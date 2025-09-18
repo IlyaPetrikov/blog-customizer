@@ -9,6 +9,7 @@
 	width: 100px;
 	height: 100px;
 	background-color: #000000;
+	border: none;
 	border-right: 1px;
 	transition: transform 0.5s ease;
 }
@@ -22,6 +23,8 @@
 }
 
 .container_open {
+	position: fixed;
+	z-index: 1001;
 	transform: translate(616px);
 }
 

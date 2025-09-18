@@ -4,9 +4,13 @@
 	justify-content: center;
 	align-items: center;
 	row-gap: 24px;
-	max-width: var(--container-width, auto);
+	max-width: var(--container-width);
 	margin: 0 auto;
 	padding: 72px 0 144px;
+	color: var(--font-color);
+	font-size: var(--font-size);
+	font-family: var(--font-family);
+	background-color: var(--bg-color);
 }
 
 .titleDescription {
